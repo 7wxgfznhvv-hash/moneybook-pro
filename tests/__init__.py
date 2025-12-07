@@ -1,0 +1,2 @@
+"""Tests for MoneyBook Pro."""
+
